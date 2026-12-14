@@ -2,6 +2,10 @@
 
 Project guide and version map for the Crude Sovereignty Index and Loam Index by Shaun P. Ferguson.
 
+## Maintenance model
+
+Zenodo is the sole authoritative archive for all files, data, code, licenses, and version history. This GitHub repository is only a project guide and version map; it does not mirror the packages.
+
 **Project website:**  
 https://plzrlg75dmm4g.ok.kimi.link/
 
