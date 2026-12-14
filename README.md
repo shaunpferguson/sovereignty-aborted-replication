@@ -32,7 +32,7 @@ The versioned Zenodo packages are the authoritative record for files, data, code
 | Current expanded CSI architecture | CSI v1.1, package 1.1.4 | https://doi.org/10.5281/zenodo.24734640 |
 | Legacy CSI v0.5 + Loam Index research | Package v0.9.3 | https://doi.org/10.5281/zenodo.24615036 |
 | Complete legacy and expanded package history | Concept DOI | https://doi.org/10.5281/zenodo.24185653 |
-| Experimental resolution and reporting tests | CSI v5 experimental package | https://doi.org/10.5281/zenodo.25177884 |
+| Experimental resolution, reporting and developmental-indicator tests | CSI v5 experimental package and supplement | https://doi.org/10.5281/zenodo.25177884 |
 | Sources, retrieval, and reproducibility | Methods and provenance report | https://doi.org/10.5281/zenodo.24882925 |
 
 ## Important version distinction
@@ -41,7 +41,8 @@ The three lines are not interchangeable:
 
 - **CSI v0.5 + Loam Index:** the legacy positional-sovereignty and productive-capacity panel.
 - **Expanded CSI v1.1:** the current expanded cross-sectional architecture, supplied in package 1.1.4.
-- **Experimental v5:** resolution and reporting tests only. It is **not a replacement index**, introduces no released coefficient or replacement country score, and does not supersede either baseline package.
+- - **Experimental v5:** resolution, reporting and developmental-indicator tests only. It is **not a replacement index**, introduces no released coefficient or replacement country score, and does not supersede either baseline package. The developmental indicators supplement is available at https://doi.org/10.5281/zenodo.25194024.
+
 
 Do not combine datasets, scorers, codebooks, or outputs from different package lines.
 
